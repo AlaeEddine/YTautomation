@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "historyId": "c916f190-cc2a-4031-b3d8-204d18ba8551",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\26\\268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a"
+    },
+    "CLAUDE.md": {
+      "hash": "268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\26\\268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a"
+    },
+    "assets/swiss-grid.svg": {
+      "hash": "710b2ff8208d15a7d30c987d041942769e4565390c458a4162860d6bad914a28",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\71\\710b2ff8208d15a7d30c987d041942769e4565390c458a4162860d6bad914a28"
+    },
+    "compositions/captions.html": {
+      "hash": "ef664d30ef9cad5c777e3218adb61f65f10da412b282cd5d61c68e7461f93acf",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\ef\\ef664d30ef9cad5c777e3218adb61f65f10da412b282cd5d61c68e7461f93acf"
+    },
+    "compositions/graphics.html": {
+      "hash": "625b6e23b4d4fedd9f2308ebde78484205e3e0d0d46bddc25747b6dbac20219c",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\62\\625b6e23b4d4fedd9f2308ebde78484205e3e0d0d46bddc25747b6dbac20219c"
+    },
+    "compositions/intro.html": {
+      "hash": "652448deda76a713c6eefa1fd7bdc276db65474c8fd10f928b042b9df296a7db",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\65\\652448deda76a713c6eefa1fd7bdc276db65474c8fd10f928b042b9df296a7db"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "hyperframes.lock.json": {
+      "hash": "7ca4c6668a8d17fbbe47a0d3a69fadb2f410340eea3f79015183a4d51fe20301",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\7c\\7ca4c6668a8d17fbbe47a0d3a69fadb2f410340eea3f79015183a4d51fe20301"
+    },
+    "index.html": {
+      "hash": "2a040bb5ce0035cdcec80581d346cc7f678c53f866685f64934f7c37c50078c4",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\2a\\2a040bb5ce0035cdcec80581d346cc7f678c53f866685f64934f7c37c50078c4"
+    },
+    "meta.json": {
+      "hash": "76e4bdc3205b49439dfe92d84d1471d75214ae48a8445d1ac76df1b5d4707b6d",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\76\\76e4bdc3205b49439dfe92d84d1471d75214ae48a8445d1ac76df1b5d4707b6d"
+    },
+    "package.json": {
+      "hash": "3cb3320b8b00145b6e23503422078d461ef9e88213d3b87332e3d719dee966ef",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\c916f190-cc2a-4031-b3d8-204d18ba8551\\blobs\\3c\\3cb3320b8b00145b6e23503422078d461ef9e88213d3b87332e3d719dee966ef"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "db7df4b0-7afb-4af5-93f5-cf449c1d8e61"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "db7df4b0-7afb-4af5-93f5-cf449c1d8e61",
+        "scope": "project",
+        "report": "C:\\Users\\Admin\\Downloads\\YTautomation\\studio\\hf-lab\\lab1\\.hyperframes\\artifacts\\checks\\db7df4b0-7afb-4af5-93f5-cf449c1d8e61.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1794734175244,
+        "contentHash": "507beb57af1a420a4abb7b8b00b28e006d6cb92442589c8a078317282fb19734",
+        "revision": null,
+        "inputFingerprint": "9af41a74e00034a2c81436049fc7d8b53ce7deaa1c184db3b66601f2d7c0ba4f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8fa575da-a442-4fc9-9dbf-b42ef5e222a3",
+      "completedAt": 1794734298249,
+      "output": "C:\\Users\\Admin\\Downloads\\YTautomation\\studio\\hf-lab\\lab1\\renders\\lab1_2026-11-15_09-17-37.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

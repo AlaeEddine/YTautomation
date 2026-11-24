@@ -1,0 +1,501 @@
+{
+ "format": "livliv-model",
+ "version": 4,
+ "name": "image_23ed45",
+ "meta": {
+  "generator": {
+   "name": "livliv.ai",
+   "build": "570c0bd"
+  },
+  "created": "2026-11-14T05:12:54Z",
+  "license": {
+   "id": "LicenseRef-LivLiv-Terms",
+   "url": "https://livliv.ai/terms",
+   "text": "LivLiv Terms of Service (2026-11-12), section 5: exported on the free plan: personal creation and non-commercial use; commercial distribution needs a character exported on a paid plan. Keep the LivLiv mark."
+  },
+  "watermark": {
+   "kind": "livliv",
+   "center": false
+  }
+ },
+ "requires": [],
+ "files": {
+  "avatar": "avatar.webp",
+  "cover": "cover.webp",
+  "x-livliv-input": "source/input.png",
+  "x-livliv-upload": "source/upload.png"
+ },
+ "canvas": [
+  1024,
+  1536
+ ],
+ "profile": {
+  "id": "mature",
+  "facing": "front",
+  "glasses": false
+ },
+ "rig": {
+  "yaw": 0.3,
+  "pitch": 0.24,
+  "roll": 0.55,
+  "bulge": 0.6,
+  "hair": {
+   "front": [
+    140,
+    11,
+    0.022,
+    70,
+    7
+   ],
+   "back": [
+    48,
+    5.5,
+    0.06,
+    24,
+    3.5
+   ]
+  },
+  "hair_limit": 0.25,
+  "wind": 1.0,
+  "breath": 1.0,
+  "sway": 1.0,
+  "brow": 0.06,
+  "body": {
+   "yaw": 0.35,
+   "roll": 0.3,
+   "breath": 1.0,
+   "bust": 0.0
+  },
+  "chains": [
+   {
+    "id": "acc_0",
+    "attach": "body",
+    "depth": 0.0,
+    "points": [
+     [
+      457.5,
+      560.0
+     ],
+     [
+      504.9,
+      604.0
+     ],
+     [
+      513.0,
+      647.0
+     ],
+     [
+      513.5,
+      691.0
+     ]
+    ],
+    "k": [
+     36.0,
+     18.0
+    ],
+    "damp": 4.5,
+    "drive": 1.6,
+    "hang": 0.95,
+    "wind": 0.8,
+    "freq": 0.5,
+    "limit": 16.0,
+    "sigma": 91.5
+   }
+  ]
+ },
+ "anchors": {
+  "head": {
+   "cx": 509.0,
+   "cy": 263.5,
+   "rx": 120.0,
+   "ry": 185.5
+  },
+  "face": [
+   373.0,
+   162.0,
+   648.0,
+   469.0
+  ],
+  "neck_y": 446.0,
+  "top_y": 16.0,
+  "bottom_y": 1535.0,
+  "hair_root_y": 78.0,
+  "eyes": [
+   [
+    424.0,
+    262.0,
+    477.0,
+    280.0
+   ],
+   [
+    544.0,
+    261.0,
+    596.0,
+    281.0
+   ]
+  ],
+  "brows": [
+   [
+    410.0,
+    230.0,
+    491.0,
+    267.0
+   ],
+   [
+    528.0,
+    230.0,
+    610.0,
+    267.0
+   ]
+  ],
+  "brow_lines": [
+   {
+    "x": [
+     373.6,
+     387.5,
+     401.5,
+     415.5,
+     429.5,
+     443.5,
+     457.5,
+     471.5,
+     485.5,
+     499.5,
+     513.5,
+     527.5
+    ],
+    "bottom": [
+     244.0,
+     244.0,
+     244.0,
+     245.0,
+     246.0,
+     252.0,
+     255.0,
+     259.0,
+     265.0,
+     267.0,
+     267.0,
+     267.0
+    ],
+    "lid": [
+     309.2,
+     309.2,
+     309.2,
+     310.2,
+     311.2,
+     317.2,
+     320.2,
+     324.2,
+     330.2,
+     332.2,
+     332.2,
+     332.2
+    ]
+   },
+   {
+    "x": [
+     491.1,
+     505.3,
+     519.4,
+     533.6,
+     547.8,
+     561.9,
+     576.1,
+     590.2,
+     604.4,
+     618.6,
+     632.7,
+     646.9
+    ],
+    "bottom": [
+     267.0,
+     267.0,
+     267.0,
+     264.0,
+     259.0,
+     255.0,
+     251.0,
+     242.0,
+     245.0,
+     244.0,
+     244.0,
+     244.0
+    ],
+    "lid": [
+     332.2,
+     332.2,
+     332.2,
+     329.2,
+     324.2,
+     320.2,
+     316.2,
+     307.2,
+     310.2,
+     309.2,
+     309.2,
+     309.2
+    ]
+   }
+  ],
+  "jaw": {
+   "top": 327.0,
+   "chin": 446.0,
+   "half": 0.0,
+   "open": 0.0,
+   "round": 0.0,
+   "wide": 0.0
+  },
+  "chest": {
+   "cx": 510.5,
+   "cy": 814.0,
+   "rx": 229.9,
+   "ry": 110.52
+  }
+ },
+ "expressions": [
+  {
+   "id": "smile",
+   "label": {
+    "zh": "笑",
+    "zh-Hant": "笑",
+    "en": "Smile",
+    "ja": "笑顔"
+   },
+   "hotkey": "1"
+  }
+ ],
+ "layers": [
+  {
+   "id": "back_hair",
+   "texture": "textures/back_hair.webp",
+   "x": 330,
+   "y": 12,
+   "w": 348,
+   "h": 456,
+   "group": "hair_back",
+   "depth": -0.35
+  },
+  {
+   "id": "body",
+   "texture": "textures/body.webp",
+   "x": 50,
+   "y": 296,
+   "w": 923,
+   "h": 1240,
+   "group": "body",
+   "depth": 0.0
+  },
+  {
+   "id": "acc_0",
+   "texture": "textures/acc_0.webp",
+   "x": 434,
+   "y": 488,
+   "w": 192,
+   "h": 256,
+   "group": "body",
+   "depth": 0.0,
+   "bones": [
+    "acc_0"
+   ]
+  },
+  {
+   "id": "neck_shadow",
+   "texture": "textures/neck_shadow.webp",
+   "x": 419,
+   "y": 354,
+   "w": 185,
+   "h": 167,
+   "group": "head",
+   "depth": 0.0,
+   "role": "neck_shadow"
+  },
+  {
+   "id": "face",
+   "texture": "textures/face.webp",
+   "x": 388,
+   "y": 74,
+   "w": 244,
+   "h": 381,
+   "group": "head",
+   "depth": 0.0
+  },
+  {
+   "id": "eye_L_skin",
+   "texture": "textures/eye_L_skin.webp",
+   "x": 414,
+   "y": 254,
+   "w": 79,
+   "h": 37,
+   "group": "head",
+   "depth": 0.0
+  },
+  {
+   "id": "eye_L_closed",
+   "texture": "textures/eye_L_closed.webp",
+   "x": 411,
+   "y": 247,
+   "w": 92,
+   "h": 48,
+   "group": "head",
+   "depth": 0.0,
+   "role": "lid_L"
+  },
+  {
+   "id": "eye_L",
+   "texture": "textures/eye_L.webp",
+   "mask": "textures/eye_L_mask.webp",
+   "x": 411,
+   "y": 247,
+   "w": 92,
+   "h": 48,
+   "group": "head",
+   "depth": 0.0,
+   "role": "eye_L",
+   "pivot": [
+    450.5,
+    273.16
+   ]
+  },
+  {
+   "id": "iris_L",
+   "texture": "textures/iris_L.webp",
+   "x": 432,
+   "y": 249,
+   "w": 43,
+   "h": 35,
+   "group": "head",
+   "depth": 0.0,
+   "role": "iris_L",
+   "pivot": [
+    450.5,
+    273.16
+   ],
+   "clip": "eye_L",
+   "range": [
+    10.07,
+    3.06
+   ]
+  },
+  {
+   "id": "eye_R_skin",
+   "texture": "textures/eye_R_skin.webp",
+   "x": 527,
+   "y": 249,
+   "w": 81,
+   "h": 42,
+   "group": "head",
+   "depth": 0.0
+  },
+  {
+   "id": "eye_R_closed",
+   "texture": "textures/eye_R_closed.webp",
+   "x": 516,
+   "y": 243,
+   "w": 96,
+   "h": 52,
+   "group": "head",
+   "depth": 0.0,
+   "role": "lid_R"
+  },
+  {
+   "id": "eye_R",
+   "texture": "textures/eye_R.webp",
+   "mask": "textures/eye_R_mask.webp",
+   "x": 516,
+   "y": 243,
+   "w": 96,
+   "h": 52,
+   "group": "head",
+   "depth": 0.0,
+   "role": "eye_R",
+   "pivot": [
+    570.0,
+    273.4
+   ]
+  },
+  {
+   "id": "iris_R",
+   "texture": "textures/iris_R.webp",
+   "x": 545,
+   "y": 257,
+   "w": 44,
+   "h": 24,
+   "group": "head",
+   "depth": 0.0,
+   "role": "iris_R",
+   "pivot": [
+    570.0,
+    273.4
+   ],
+   "clip": "eye_R",
+   "range": [
+    9.88,
+    3.4000000000000004
+   ]
+  },
+  {
+   "id": "mouth",
+   "texture": "textures/mouth.webp",
+   "frames": [
+    "textures/mouth_f0.webp",
+    "textures/mouth_f1.webp",
+    "textures/mouth_f2.webp",
+    "textures/mouth_f3.webp",
+    "textures/mouth_f4.webp"
+   ],
+   "visemes": [
+    "closed",
+    "half",
+    "open",
+    "round",
+    "wide"
+   ],
+   "x": 443,
+   "y": 303,
+   "w": 139,
+   "h": 132,
+   "group": "head",
+   "depth": 0.0,
+   "role": "mouth",
+   "pivot": [
+    510.5,
+    327.0
+   ]
+  },
+  {
+   "id": "expr_smile",
+   "texture": "textures/expr_smile.webp",
+   "talk": "textures/expr_smile_talk.webp",
+   "x": 385,
+   "y": 208,
+   "w": 249,
+   "h": 237,
+   "group": "head",
+   "depth": 0.0,
+   "role": "expr",
+   "expression": "smile",
+   "brows": "redrawn"
+  },
+  {
+   "id": "side_hair",
+   "texture": "textures/side_hair.webp",
+   "x": 414,
+   "y": 364,
+   "w": 194,
+   "h": 22,
+   "group": "hair_side",
+   "depth": 0.1
+  },
+  {
+   "id": "front_hair",
+   "texture": "textures/front_hair.webp",
+   "x": 363,
+   "y": 70,
+   "w": 294,
+   "h": 304,
+   "group": "hair_front",
+   "depth": 0.07
+  }
+ ]
+}

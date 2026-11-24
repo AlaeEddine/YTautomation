@@ -1,0 +1,755 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 4
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 3,
+    "warningCount": 1,
+    "infoCount": 7,
+    "findings": [
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 0.556,
+        "selector": "#group-0 > div:nth-of-type(1)",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 421.72,
+          "top": 868,
+          "right": 1498.27,
+          "bottom": 940,
+          "width": 1076.55,
+          "height": 72
+        },
+        "text": "WE ASKED WHAT YOU NEEDED.",
+        "fixHint": "Text is 1077px x 72px inside 1077px x 72px and overflows by up to 7px; increase the text box height to at least ~79px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 421.72,
+          "y": 868,
+          "width": 1076.55,
+          "height": 72
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 1.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.556,
+          1.667
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 3.889,
+        "selector": "#group-2 > div:nth-of-type(1)",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 160,
+          "top": 868,
+          "right": 1760,
+          "bottom": 940,
+          "width": 1600,
+          "height": 72
+        },
+        "text": "MOTION GRAPHICS, SIXTY-TWO PERCENT SAID",
+        "fixHint": "Text is 1600px x 72px inside 1600px x 72px and overflows by up to 16px; resize the text box to at least ~1616px x 79px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "right": 16,
+          "bottom": 7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 160,
+          "y": 868,
+          "width": 1600,
+          "height": 72
+        },
+        "firstSeen": 3.889,
+        "lastSeen": 5,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          3.889,
+          5
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 6.111,
+        "selector": "#group-3 > div:nth-of-type(1)",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 318.33,
+          "top": 868,
+          "right": 1601.66,
+          "bottom": 940,
+          "width": 1283.33,
+          "height": 72
+        },
+        "text": "STATIC CONTENT WAS COSTING YOU",
+        "fixHint": "Text is 1283px x 72px inside 1283px x 72px and overflows by up to 7px; increase the text box height to at least ~79px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 318.33,
+          "y": 868,
+          "width": 1283.33,
+          "height": 72
+        },
+        "firstSeen": 6.111,
+        "lastSeen": 7.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          6.111,
+          7.222
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 0.556,
+        "selector": "div.grid-container",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 2080,
+          "bottom": 1240,
+          "width": 2080,
+          "height": 1240
+        },
+        "containerSelector": "#graphics-comp > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 160,
+          "bottom": 160
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graphics.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 2080,
+          "height": 1240
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 9.444,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          0.556,
+          1.667,
+          2.778,
+          3.889,
+          5,
+          6.111,
+          7.222,
+          8.333,
+          9.444
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 0.556,
+        "selector": "h1.title",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1567.41,
+          "top": 382.59,
+          "right": -252.66,
+          "bottom": 599.59,
+          "width": 1314.75,
+          "height": 217
+        },
+        "containerSelector": "#master-root",
+        "text": "HYPERFRAMES",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 1567.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": -1567.41,
+          "y": 382.59,
+          "width": 1314.75,
+          "height": 217
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 0.556,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.556
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 0.556,
+        "selector": "h2.subtitle",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1600,
+          "top": 591.59,
+          "right": -762.89,
+          "bottom": 668.59,
+          "width": 837.11,
+          "height": 77
+        },
+        "containerSelector": "#master-root",
+        "text": "THE SURVEY FINDINGS",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 1600
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": -1600,
+          "y": 591.59,
+          "width": 837.11,
+          "height": 77
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 0.556,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.556
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.556,
+        "selector": "h1.title",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1567.41,
+          "top": 410.59,
+          "right": 192.59,
+          "bottom": 572.59,
+          "width": 1760,
+          "height": 162
+        },
+        "containerSelector": "div.text-wrapper",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 410.59,
+          "right": 1920,
+          "bottom": 669.39,
+          "width": 1760,
+          "height": 258.8
+        },
+        "overflow": {
+          "left": 1727.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": -1567.41,
+          "y": 410.59,
+          "width": 1760,
+          "height": 162
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 0.556,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.556
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.556,
+        "selector": "h2.subtitle",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1600,
+          "top": 592.59,
+          "right": 160,
+          "bottom": 669.39,
+          "width": 1760,
+          "height": 76.8
+        },
+        "containerSelector": "div.text-wrapper",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 410.59,
+          "right": 1920,
+          "bottom": 669.39,
+          "width": 1760,
+          "height": 258.8
+        },
+        "overflow": {
+          "left": 1760
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": -1600,
+          "y": 592.59,
+          "width": 1760,
+          "height": 76.8
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 0.556,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.556
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 2.778,
+        "selector": "#group-1 > div:nth-of-type(1)",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 315.03,
+          "top": 868,
+          "right": 1604.97,
+          "bottom": 940,
+          "width": 1289.94,
+          "height": 72
+        },
+        "text": "FORTY-SEVEN PERCENT OF YOU SAID",
+        "fixHint": "Text is 1290px x 72px inside 1290px x 72px and overflows by up to 7px; increase the text box height to at least ~79px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 315.03,
+          "y": 868,
+          "width": 1289.94,
+          "height": 72
+        },
+        "firstSeen": 2.778,
+        "lastSeen": 2.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.778
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 8.333,
+        "selector": "#group-4 > div:nth-of-type(1)",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 406.02,
+          "top": 868,
+          "right": 1513.97,
+          "bottom": 940,
+          "width": 1107.95,
+          "height": 72
+        },
+        "text": "ATTENTION, AND THREE OUT OF",
+        "fixHint": "Text is 1108px x 72px inside 1108px x 72px and overflows by up to 7px; increase the text box height to at least ~79px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 406.02,
+          "y": 868,
+          "width": 1107.95,
+          "height": 72
+        },
+        "firstSeen": 8.333,
+        "lastSeen": 8.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.333
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 9.444,
+        "selector": "#group-5 > div:nth-of-type(1)",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 493.83,
+          "top": 868,
+          "right": 1426.16,
+          "bottom": 940,
+          "width": 932.33,
+          "height": 72
+        },
+        "text": "FOUR SAID YOU KNOW THE",
+        "fixHint": "Text is 932px x 72px inside 932px x 72px and overflows by up to 7px; increase the text box height to at least ~79px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 493.83,
+          "y": 868,
+          "width": 932.33,
+          "height": 72
+        },
+        "firstSeen": 9.444,
+        "lastSeen": 9.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.444
+        ]
+      }
+    ],
+    "duration": 10,
+    "samples": [
+      0.556,
+      1.667,
+      2.778,
+      3.889,
+      5,
+      6.111,
+      7.222,
+      8.333,
+      9.444
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 11,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.12:1; WCAG AA requires 3:1.",
+        "text": "47%",
+        "fg": "rgb(212,160,23)",
+        "bg": "rgb(242,242,242)",
+        "ratio": 2.12,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(176,133,19)",
+        "large": true,
+        "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graphics.html",
+        "bbox": {
+          "x": 291.65625,
+          "y": 303.328125,
+          "width": 327.71875,
+          "height": 112
+        },
+        "time": 2.778,
+        "times": [
+          2.778
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 2.12:1; WCAG AA requires 3:1.",
+        "text": "62%",
+        "fg": "rgb(212,160,23)",
+        "bg": "rgb(242,242,242)",
+        "ratio": 2.12,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(176,133,19)",
+        "large": true,
+        "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graphics.html",
+        "bbox": {
+          "x": 291.65625,
+          "y": 303.328125,
+          "width": 331.140625,
+          "height": 112
+        },
+        "time": 5,
+        "times": [
+          5,
+          7.222
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.12:1; WCAG AA requires 3:1.",
+        "text": "3 OF 4",
+        "fg": "rgb(212,160,23)",
+        "bg": "rgb(242,242,242)",
+        "ratio": 2.12,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(176,133,19)",
+        "large": true,
+        "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graphics.html",
+        "bbox": {
+          "x": 1100,
+          "y": 303.328125,
+          "width": 438.046875,
+          "height": 112
+        },
+        "time": 9.444,
+        "times": [
+          9.444
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      0.556,
+      2.778,
+      5,
+      7.222,
+      9.444
+    ],
+    "checked": 15,
+    "passed": 11
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"NEED MOTION GRAPHICS\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "NEED MOTION GRAPHICS",
+        "selector": "#stat1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graphics.html",
+        "bbox": {
+          "x": 274.62,
+          "y": 430.33,
+          "width": 335.53,
+          "height": 29
+        },
+        "time": 2,
+        "times": [
+          2,
+          4.75,
+          9
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 2.5,
+        "elements": [
+          {
+            "selector": "#stat1 > div:nth-of-type(2)",
+            "text": "NEED MOTION GRAPHICS",
+            "fontPx": 24,
+            "time": 2,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#stat2 > div:nth-of-type(2)",
+            "text": "LOSING ATTENTION",
+            "fontPx": 24,
+            "time": 4.75,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#stat3 > div:nth-of-type(2)",
+            "text": "LACK EDITING SKILLS",
+            "fontPx": 24,
+            "time": 9,
+            "seconds": 1
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"3 OF 4\" (3 words) is on screen 1.07 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "3 OF 4",
+        "selector": "#stat3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graphics.html",
+        "bbox": {
+          "x": 1128.12,
+          "y": 274.33,
+          "width": 438.04999999999995,
+          "height": 170
+        },
+        "time": 8.938,
+        "words": 3,
+        "seconds": 1.066,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 8.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9,
+            "opacity": 0.86,
+            "heightPx": 170
+          },
+          {
+            "time": 9.125,
+            "opacity": 1,
+            "heightPx": 170
+          },
+          {
+            "time": 9.25,
+            "opacity": 1,
+            "heightPx": 170
+          },
+          {
+            "time": 9.375,
+            "opacity": 1,
+            "heightPx": 170
+          },
+          {
+            "time": 9.5,
+            "opacity": 1,
+            "heightPx": 170
+          },
+          {
+            "time": 9.625,
+            "opacity": 1,
+            "heightPx": 170
+          },
+          {
+            "time": 9.75,
+            "opacity": 1,
+            "heightPx": 170
+          },
+          {
+            "time": 9.875,
+            "opacity": 1,
+            "heightPx": 170
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 80
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
