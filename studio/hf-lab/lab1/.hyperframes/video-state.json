@@ -1,4 +1,4 @@
-{
+﻿{
   "version": 1,
   "historyId": "c916f190-cc2a-4031-b3d8-204d18ba8551",
   "currentRevision": null,
@@ -60,7 +60,7 @@
       {
         "id": "db7df4b0-7afb-4af5-93f5-cf449c1d8e61",
         "scope": "project",
-        "report": "C:\\Users\\Admin\\Downloads\\YTautomation\\studio\\hf-lab\\lab1\\.hyperframes\\artifacts\\checks\\db7df4b0-7afb-4af5-93f5-cf449c1d8e61.json",
+        "report": "D:\\\\YTautomation\\studio\\hf-lab\\lab1\\.hyperframes\\artifacts\\checks\\db7df4b0-7afb-4af5-93f5-cf449c1d8e61.json",
         "metadata": {
           "ok": false,
           "browserSkipped": false,
@@ -103,7 +103,7 @@
     "latest": {
       "id": "8fa575da-a442-4fc9-9dbf-b42ef5e222a3",
       "completedAt": 1794734298249,
-      "output": "C:\\Users\\Admin\\Downloads\\YTautomation\\studio\\hf-lab\\lab1\\renders\\lab1_2026-11-15_09-17-37.mp4",
+      "output": "D:\\\\YTautomation\\studio\\hf-lab\\lab1\\renders\\lab1_2026-11-15_09-17-37.mp4",
       "status": "completed",
       "revision": null
     },
@@ -111,3 +111,4 @@
   },
   "pendingArtifactCleanup": []
 }
+
