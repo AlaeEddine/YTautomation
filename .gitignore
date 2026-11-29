@@ -6,3 +6,6 @@
 /laravel-4-youtube-uploader/
 /laravel-5-social-redirect-manager/
 /laravel-6-analytics-intelligence/
+# OAuth client secrets (local only)
+*client_secret*.apps.googleusercontent.com.json
+
