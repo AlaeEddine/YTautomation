@@ -16,13 +16,30 @@ function Write-Log {
     Add-Content -LiteralPath $logFile -Value $line
 }
 
+# --- Singleton : un seul surveillant doit tourner. Sans ce garde-fou, deux
+# copies rappellent chacune `demarrer-tout.bat queues` et creent des doublons.
+$selfPidFile = Join-Path $root 'laravel-3-livliv-narration-manager\storage\app\worker-YT_WATCHDOG.pid'
+$watchdogs = @(Get-CimInstance Win32_Process | Where-Object {
+    $_.Name -eq 'powershell.exe' -and
+    $_.CommandLine -like '*-File*WATCHDOG_YTAUTO*' -and
+    $_.CommandLine -notlike '*-Command*'
+})
+if ($watchdogs.Count -gt 1) {
+    $oldest = $watchdogs | Sort-Object CreationDate | Select-Object -First 1
+    if ($oldest.ProcessId -ne $PID) { exit }
+}
+Set-Content -LiteralPath $selfPidFile -Value $PID -Encoding ascii
+
 $workers = @(
     @{ Name = 'YT_L1_SCHED'; Pattern = 'artisan schedule:work'; Dir = 'laravel-1-job-offers-collector' },
     @{ Name = 'YT_L2_QUEUE'; Pattern = 'artisan queue:work --queue=default'; Dir = 'laravel-2-orchestrator' },
     @{ Name = 'YT_L2_SCHED'; Pattern = 'artisan schedule:work'; Dir = 'laravel-2-orchestrator' },
     @{ Name = 'YT_L3_QUEUE'; Pattern = 'artisan queue:work'; Dir = 'laravel-3-livliv-narration-manager' },
     @{ Name = 'YT_L4_SCHED'; Pattern = 'artisan schedule:work'; Dir = 'laravel-4-youtube-uploader' },
-    @{ Name = 'YT_L4_QUEUE'; Pattern = 'l4-database'; Dir = 'laravel-4-youtube-uploader' }
+    @{ Name = 'YT_L4_QUEUE'; Pattern = 'l4-database'; Dir = 'laravel-4-youtube-uploader' },
+    @{ Name = 'YT_L6_SCHED'; Pattern = 'artisan schedule:work'; Dir = 'laravel-6-analytics-intelligence' },
+    @{ Name = 'YT_L6_QUEUE_DEFAULT'; Pattern = 'l6-database --queue=l6-default'; Dir = 'laravel-6-analytics-intelligence' },
+    @{ Name = 'YT_L6_QUEUE_CPU'; Pattern = 'l6-database --queue=l6-cpu'; Dir = 'laravel-6-analytics-intelligence' }
 )
 
 while ($true) {

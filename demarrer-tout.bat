@@ -89,6 +89,10 @@ rem YT_L3_QUEUE_2 retire : deux workers L3 lancaient TTS FR et rendu AR en
 rem parallele (machine saturee, video par video impossible). Un seul worker.
 call :start_worker "L4 - Scheduler (sync/select)" "%ROOT%laravel-4-youtube-uploader" "artisan schedule:work" YT_L4_SCHED
 call :start_worker "L4 - Queue upload YouTube" "%ROOT%laravel-4-youtube-uploader" "artisan queue:work l4-database --timeout=3600 --tries=5" YT_L4_QUEUE
+rem L6 - analytics/autonomie : hors chaine L1-L4 d'origine, supervise ici (1 scheduler + 2 files).
+call :start_worker "L6 - Scheduler (analytics/autonomie)" "%ROOT%laravel-6-analytics-intelligence" "artisan schedule:work" YT_L6_SCHED
+call :start_worker "L6 - Queue default" "%ROOT%laravel-6-analytics-intelligence" "artisan queue:work l6-database --queue=l6-default --sleep=3 --tries=3 --timeout=600" YT_L6_QUEUE_DEFAULT
+call :start_worker "L6 - Queue cpu" "%ROOT%laravel-6-analytics-intelligence" "artisan queue:work l6-database --queue=l6-cpu --sleep=3 --tries=3 --timeout=900" YT_L6_QUEUE_CPU
 
 echo.
 echo === Controle de sante + surveillant ===
@@ -114,6 +118,10 @@ rem YT_L3_QUEUE_2 retire : deux workers L3 lancaient TTS FR et rendu AR en
 rem parallele (machine saturee, video par video impossible). Un seul worker.
 call :start_worker "L4 - Scheduler (sync/select)" "%ROOT%laravel-4-youtube-uploader" "artisan schedule:work" YT_L4_SCHED
 call :start_worker "L4 - Queue upload YouTube" "%ROOT%laravel-4-youtube-uploader" "artisan queue:work l4-database --timeout=3600 --tries=5" YT_L4_QUEUE
+rem L6 - analytics/autonomie : hors chaine L1-L4 d'origine, supervise ici (1 scheduler + 2 files).
+call :start_worker "L6 - Scheduler (analytics/autonomie)" "%ROOT%laravel-6-analytics-intelligence" "artisan schedule:work" YT_L6_SCHED
+call :start_worker "L6 - Queue default" "%ROOT%laravel-6-analytics-intelligence" "artisan queue:work l6-database --queue=l6-default --sleep=3 --tries=3 --timeout=600" YT_L6_QUEUE_DEFAULT
+call :start_worker "L6 - Queue cpu" "%ROOT%laravel-6-analytics-intelligence" "artisan queue:work l6-database --queue=l6-cpu --sleep=3 --tries=3 --timeout=900" YT_L6_QUEUE_CPU
 call :start_watchdog
 echo Workers L1/L2/L3/L4 et surveillant relances (L3 unique).
 exit /b 0
@@ -163,8 +171,9 @@ if exist "%WPID%" (
     set "WOLDPID="
     for /f "usebackq delims=" %%P in ("%WPID%") do set "WOLDPID=%%P"
     rem Le PID peut venir d'un worker deja vivant sans marqueur d'environnement
-    rem (reprise manuelle apres incident) : on le reconnait aussi a 'queue:work'.
-    powershell -NoProfile -Command "$p = $null; try { $p = Get-CimInstance Win32_Process -Filter ('ProcessId=' + '!WOLDPID!') -ErrorAction Stop } catch { }; if ($p -and ($p.CommandLine -like '*%~4=1*' -or ($p.Name -eq 'php.exe' -and $p.CommandLine -like '*artisan queue:work*'))) { exit 1 } else { exit 0 }"
+    rem (reprise manuelle apres incident) : on le reconnait aussi a sa ligne de
+    rem commande complete (ex. "artisan schedule:work"), sinon on recree un doublon.
+    powershell -NoProfile -Command "$p = $null; try { $p = Get-CimInstance Win32_Process -Filter ('ProcessId=' + '!WOLDPID!') -ErrorAction Stop } catch { }; if ($p -and ($p.CommandLine -like '*%~4=1*' -or $p.CommandLine -like '*%~3*')) { exit 1 } else { exit 0 }"
     if errorlevel 1 ( echo [OK] deja actif : %~1 & exit /b 0 )
     del "%WPID%" >nul 2>&1
 )
@@ -181,6 +190,8 @@ exit /b 0
 :start_watchdog
 rem Une seule copie du surveillant. Il verifie les PIDs chaque minute et
 rem rappele `demarrer-tout.bat queues` (idempotent) si un worker est mort.
+rem Le script ps1 possede aussi son propre verrou singleton : si deux copies
+rem demarrent en meme temps, la plus recente s'arrete immediatement.
 set "WPID=%ROOT%laravel-3-livliv-narration-manager\storage\app\worker-YT_WATCHDOG.pid"
 if exist "%WPID%" (
     set "WOLDPID="
